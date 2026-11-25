@@ -1,9 +1,10 @@
 def bin_to_dec(binarni_cislo):
+    def bin_to_dec(binarni_cislo):
     binarni_cislo = str(binarni_cislo)
     vysledek = 0
 
-    for cislice in binarni_cislo:
-        vysledek = vysledek * 2 + int(cislice)
+    for cifra in binarni_cislo:
+        vysledek = vysledek * 2 + int(cifra)
 
     return vysledek
 
